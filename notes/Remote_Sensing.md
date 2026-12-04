@@ -1,11 +1,13 @@
 # Remote Sensing
 
 **Summary**: Notes on satellite and aerial imagery for Earth observation.
-**Last updated**: 2026-11-22
+**Last updated**: 2026-12-04
 
 ---
 
 ## 2026
+
+- [Geospatial Heritage Science](https://soniadas123.github.io/geospatial-heritage-science/index.html): Sonia Das's free introductory course on GIS and remote sensing for archaeology and history students, with nine lessons (satellite imagery, cropmarks and NDVI, old maps, declassified imagery, elevation, ground-truthing, site databases, ethics) using QGIS and Google Earth Pro. Related: [[Teaching]], [[QGIS]]. Keywords: archaeology, heritage, GIS course, cropmarks, declassified imagery, QGIS
 
 - [Timing the Flames: Geostationary Satellite Detection of Diurnally Shifting Stubble Burning in Northwestern India](https://www.mdpi.com/2072-4292/18/10/1506): Hiren Jethva (Remote Sensing, 2026) shows that since 2022, farmers in Punjab/Haryana have shifted stubble burning to around and after 4 p.m., outside the noon–2 p.m. MODIS/VIIRS overpasses. A 3.8/11.2 μm fire detection algorithm applied to GEO-KOMPSAT-2A AMI geostationary data (2019–2025) reveals these fires, which polar-orbiting sensors miss, and this leads to underestimated emissions in air quality forecasts. Related: [[Agriculture]], [[Climate]], [[Papers]]. Keywords: stubble burning, fire detection, geostationary satellite, MODIS, VIIRS, air quality
 

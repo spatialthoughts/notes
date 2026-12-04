@@ -1,11 +1,13 @@
 # Web Mapping
 
 **Summary**: Notes on web mapping libraries, tools, and interactive visualizations.
-**Last updated**: 2026-09-23
+**Last updated**: 2026-12-04
 
 ---
 
 ## 2026
+
+- [OpenGeoWorld](https://github.com/perezjoan/opengeoworld): MIT-licensed browser app by Urban Geo Analytics that builds an interactive 3D city for any location from open data (OpenStreetMap, IGN, USGS) with three.js, no API key or server. Exports GLB, GeoJSON and 3D Tiles. Related: [[Urban_Planning]], [[Data]]. Keywords: 3D city, OpenStreetMap, three.js, 3D Tiles, browser, digital twin
 
 - [TerraServe](https://terraserve.io/): Rust-based OGC map server that turns satellite imagery and map data into WMS, WMTS, and TMS tiles for any GIS client, with custom implementations of reprojection, tiling, and styling that skip GDAL, MapServer, and GeoServer entirely, in a 146MB footprint. Related: [[CNG]]. Keywords: web mapping, Rust, OGC, WMS, WMTS, map server, cloud-native
 

@@ -1,11 +1,13 @@
 # AI
 
 **Summary**: Notes on artificial intelligence tools, models, and applications, including generative AI and LLMs.
-**Last updated**: 2026-11-24
+**Last updated**: 2026-12-04
 
 ---
 
 ## 2026
+
+- [Inspora: Fintech Landing Page](https://www.inspora.design/posts/fintech-landing-page): Web design inspiration gallery entry (large serif headlines, gold tones, Renaissance artwork) useful as visual references to give AI coding agents when building sites. Related: [[Claude_Code]], [[Tools]]. Keywords: web design, design inspiration, landing page, AI agents, UI reference
 
 - [Farewell to Human Readable Code](https://csailmit.substack.com/p/farewell-to-human-readable-code): Nir Shavit's essay (MIT CSAIL) arguing that AI-optimized code will stop being human-readable, so programs should be treated as algorithmic objects tested by behavior, pushing computer science toward the natural sciences. Related: [[Claude_Code]]. Keywords: AI coding, code readability, software engineering, LLM, essay
 

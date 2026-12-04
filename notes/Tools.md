@@ -1,11 +1,13 @@
 # Tools
 
 **Summary**: Notes on general-purpose software tools and utilities.
-**Last updated**: 2026-10-15
+**Last updated**: 2026-12-04
 
 ---
 
 ## 2026
+
+- [VisQuill](https://visquill.com/): TypeScript toolkit (VisQuill GDK) for interactive, geometry-based data visualizations whose elements stay linked while users drag and zoom. Includes a starter kit for AI coding assistants and 140+ MIT-licensed examples. Related: [[Claude_Code]], [[Cartography]]. Keywords: data visualization, TypeScript, interactive graphics, coding agents, reactive geometry
 
 - [mkdir.directory](https://mkdir.directory/): Curated list of free web design inspiration directories (galleries, award sites, landing page collections, section libraries), ranked by visitor votes. Related: [[Web_Mapping]]. Keywords: web design, inspiration, landing pages, directory, website design
 

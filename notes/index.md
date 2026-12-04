@@ -6,9 +6,9 @@ If you'd like to setup a similar website for your own notes, see the detailed gu
 
 ## Latest Finds
 
-- [Inherited Reference Artefacts in Google's GEM-15](https://eartharxiv.org/repository/view/16205/): Independent dryland evaluation of Google's 15 m GEM-15 DEM against ICESat-2 and lidar, with a destriping fix for inherited AW3D30 artefacts. [Keywords: `GEM-15` `DEM` `ICESat-2` `destriping`] — [More in Data](Data.md)
-- [Farewell to Human Readable Code](https://csailmit.substack.com/p/farewell-to-human-readable-code): Nir Shavit's essay arguing AI-optimized code will stop being human-readable and must be tested by behavior instead. [Keywords: `AI coding` `code readability` `software engineering`] — [More in AI](AI.md)
-- [Timing the Flames: Geostationary Detection of Shifting Stubble Burning](https://www.mdpi.com/2072-4292/18/10/1506): Paper showing NW India stubble burning shifted to late afternoon after 2022, evading MODIS/VIIRS overpasses but caught by geostationary GEO-KOMPSAT-2A. [Keywords: `stubble burning` `fire detection` `geostationary satellite` `air quality`] — [More in Remote Sensing](Remote_Sensing.md)
+- [Geospatial Heritage Science](https://soniadas123.github.io/geospatial-heritage-science/index.html): Sonia Das's free GIS and remote sensing course for archaeology students, using QGIS and declassified imagery. [Keywords: `archaeology` `GIS course` `cropmarks` `QGIS`] — [More in Remote Sensing](Remote_Sensing.md)
+- [Inspora: Fintech Landing Page](https://www.inspora.design/posts/fintech-landing-page): Web design inspiration entry to use as a visual reference for AI coding agents building sites. [Keywords: `web design` `design inspiration` `AI agents`] — [More in AI](AI.md)
+- [OpenGeoWorld](https://github.com/perezjoan/opengeoworld): Browser app that builds an interactive 3D city anywhere from OpenStreetMap and other open data with three.js, exporting GLB and 3D Tiles. [Keywords: `3D city` `OpenStreetMap` `three.js` `3D Tiles`] — [More in Web Mapping](Web_Mapping.md)
 
 ## Topics
 
