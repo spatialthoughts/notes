@@ -6,9 +6,9 @@ If you'd like to setup a similar website for your own notes, see the detailed gu
 
 ## Latest Finds
 
-- [Geospatial Heritage Science](https://soniadas123.github.io/geospatial-heritage-science/index.html): Sonia Das's free GIS and remote sensing course for archaeology students, using QGIS and declassified imagery. [Keywords: `archaeology` `GIS course` `cropmarks` `QGIS`] — [More in Remote Sensing](Remote_Sensing.md)
-- [Inspora: Fintech Landing Page](https://www.inspora.design/posts/fintech-landing-page): Web design inspiration entry to use as a visual reference for AI coding agents building sites. [Keywords: `web design` `design inspiration` `AI agents`] — [More in AI](AI.md)
-- [OpenGeoWorld](https://github.com/perezjoan/opengeoworld): Browser app that builds an interactive 3D city anywhere from OpenStreetMap and other open data with three.js, exporting GLB and 3D Tiles. [Keywords: `3D city` `OpenStreetMap` `three.js` `3D Tiles`] — [More in Web Mapping](Web_Mapping.md)
+- [Vernier: Ai2 Weather Downscaling Model](https://allenai.org/blog/weather-downscaling): Ai2's open model downscaling HRRR weather forecasts to 100 m using OlmoEarth satellite embeddings. [Keywords: `OlmoEarth` `embeddings` `weather downscaling` `HRRR`] — [More in Embeddings](Embeddings.md)
+- [PhenoSensing](https://github.com/JavierLopatin/PhenoSensing/): Xarray and Dask Python package for deriving phenology metrics (SOS, POS, EOS) from satellite time series. [Keywords: `phenology` `XArray` `Dask` `NDVI`] — [More in XArray](XArray.md)
+- [Elicit](https://elicit.com/): AI research assistant for finding and synthesizing scientific papers and automating literature reviews. [Keywords: `AI research` `literature review` `scientific papers`] — [More in AI](AI.md)
 
 ## Topics
 

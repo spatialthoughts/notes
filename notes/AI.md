@@ -1,11 +1,13 @@
 # AI
 
 **Summary**: Notes on artificial intelligence tools, models, and applications, including generative AI and LLMs.
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-09
 
 ---
 
 ## 2026
+
+- [Elicit](https://elicit.com/): AI research assistant that finds and synthesizes scientific papers, automates systematic literature reviews (screening, data extraction), and drafts reports with sentence-level citations. Related: [[Papers]], [[Tools]]. Keywords: Elicit, AI research, literature review, scientific papers, citations
 
 - [Inspora: Fintech Landing Page](https://www.inspora.design/posts/fintech-landing-page): Web design inspiration gallery entry (large serif headlines, gold tones, Renaissance artwork) useful as visual references to give AI coding agents when building sites. Related: [[Claude_Code]], [[Tools]]. Keywords: web design, design inspiration, landing page, AI agents, UI reference
 

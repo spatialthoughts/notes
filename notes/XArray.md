@@ -1,11 +1,13 @@
 # XArray
 
 **Summary**: Notes on XArray and multidimensional array data analysis.
-**Last updated**: 2026-08-20
+**Last updated**: 2026-12-09
 
 ---
 
 ## 2026
+
+- [PhenoSensing](https://github.com/JavierLopatin/PhenoSensing/): Xarray-native and Dask-aware Python package by Javier Lopatin for deriving phenological metrics (SOS, POS, EOS and 15 others) from satellite vegetation index time series (NDVI, EVI, kNDVI, SIF), with trend, anomaly, and uncertainty analysis. Related: [[Remote_Sensing]], [[Agriculture]], [[Python]]. Keywords: phenology, XArray, Dask, NDVI, time series, SOS EOS
 
 - [isobands: Xarray to GeoPandas Contours](https://palewi.re/docs/isobands/): Python library that converts a 2D xarray DataArray into filled contour polygons in a GeoPandas GeoDataFrame, using GDAL for contour generation and supporting explicit levels, equal intervals, or data-driven breaks (e.g. quintiles). Released by Ben Welsh as a spinoff of the Reuters Climate Monitor, with examples rendering the output via MapLibre and OpenStreetMap for web maps. Related: [[Cartography]], [[Web_Mapping]]. Keywords: XArray, isobands, contours, GeoPandas, GDAL, Reuters, MapLibre
 
