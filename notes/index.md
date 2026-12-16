@@ -7,7 +7,7 @@ If you'd like to setup a similar website for your own notes, see the detailed gu
 ## Latest Finds
 
 - [Living Boston](https://github.com/RealMithrandir/living-boston): WebGL digital twin of Boston built with Three.js from open data, with live transit, aircraft, tides and weather. [Keywords: `3D city` `digital twin` `three.js` `open data`] — [More in Web Mapping](Web_Mapping.md)
-- [OpenPlanetData](https://openplanetdata.com/): Daily OpenStreetMap extracts, admin boundaries and time zones as free GeoParquet, GeoPackage and GeoJSON downloads. [Keywords: `OpenStreetMap` `admin boundaries` `GeoParquet` `open data`] — [More in Data](Data.md)
+- [HFN Maps: Agriculture in India](https://maps.hfn.ag/): Harvesting Farmer Network's India agriculture map with crop, soil, water and mandi price layers, plus Sentinel-2 field boundaries. [Keywords: `India` `agriculture` `field boundaries` `Sentinel-2`] — [More in Data](Data.md)
 - [Vernier: Ai2 Weather Downscaling Model](https://allenai.org/blog/weather-downscaling): Ai2's open model downscaling HRRR weather forecasts to 100 m using OlmoEarth satellite embeddings. [Keywords: `OlmoEarth` `embeddings` `weather downscaling` `HRRR`] — [More in Embeddings](Embeddings.md)
 
 ## Topics
