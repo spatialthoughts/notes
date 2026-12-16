@@ -1,7 +1,7 @@
 # India GIS Data
 
 **Summary**: Datasets and data sources for India — administrative boundaries, census, socio-economic microdata, and open geospatial collections. See [[Data]] for non-India and other useful datasets.
-**Last updated**: 2026-09-04
+**Last updated**: 2026-12-16
 
 !!! warning
 
@@ -10,6 +10,8 @@
 ---
 
 ## 2026
+
+- [HFN Maps: Agriculture in India](https://maps.hfn.ag/): Interactive map by Harvesting Farmer Network (HFN) with India layers for seasonal crops, yield, soil, water, mandi prices and weather. Also offers state-level field boundaries from 10 m Sentinel-2 imagery, downloadable as CSV. Related: [[Agriculture]], [[Web_Mapping]]. Keywords: India, agriculture, field boundaries, Sentinel-2, mandi prices, crop maps
 
 - [India Data Atlas](https://indiadataatlas.deccanspatial.com/): Collection of data sources for India with learning resources. Keywords: data, India, geospatial, socio-economic, open data, learning resources
 
