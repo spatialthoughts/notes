@@ -1,11 +1,13 @@
 # Web Mapping
 
 **Summary**: Notes on web mapping libraries, tools, and interactive visualizations.
-**Last updated**: 2026-12-04
+**Last updated**: 2026-12-16
 
 ---
 
 ## 2026
+
+- [Living Boston](https://github.com/RealMithrandir/living-boston): MIT-licensed WebGL digital twin of Boston built with Three.js and TypeScript, rendering a 3D city from open data (city 3D model, USGS LiDAR, OpenStreetMap, Overture) with live MBTA transit, aircraft, tides and weather. Includes a pipeline to build other cities. Related: [[Urban_Planning]], [[Data]]. Keywords: 3D city, digital twin, three.js, open data, live transit, Boston
 
 - [OpenGeoWorld](https://github.com/perezjoan/opengeoworld): MIT-licensed browser app by Urban Geo Analytics that builds an interactive 3D city for any location from open data (OpenStreetMap, IGN, USGS) with three.js, no API key or server. Exports GLB, GeoJSON and 3D Tiles. Related: [[Urban_Planning]], [[Data]]. Keywords: 3D city, OpenStreetMap, three.js, 3D Tiles, browser, digital twin
 
